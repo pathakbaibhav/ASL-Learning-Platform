@@ -1,0 +1,31 @@
+#Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+#Data files
+*.pickle
+*.p
+*.h5
+*.hdf5
+data/raw/*
+data/processed/*
+data/augmented/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/augmented/.gitkeep
+
+#MacOS
+.DS_Store
+
+#IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
